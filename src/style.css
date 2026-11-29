@@ -97,14 +97,14 @@ p {
     padding: 0px 15px;
 }
 
-@media only screen and (min-width: 768px) {
+@media only screen and (min-width: 1050px) {
     [class*="col-"] {
         float: left;
         padding: 0px 15px;
     }
 }
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 1050px) {
     [class*="col-"] {
         float: none;
         width: 100%;
