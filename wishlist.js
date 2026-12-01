@@ -62,7 +62,7 @@ const wishlistData = {
         },
         {
             "title": "CMF Speaker S",
-            "link": "https://it.nothing.tech/products/cmf-speaker-s?Color=Dark+Grey",
+            "link": "https://amzn.eu/d/0fhCmfrZ",
             "image": "https://m.media-amazon.com/images/I/71wQiFNtdfL._AC_SL1500_.jpg"
         },
         {
